@@ -19,7 +19,11 @@ const AddHotel = () => {
     mutate(hotelFormData);
   };
 
-  return <ManageHotelForm onSave={handleSave} isLoading={isLoading} />;
+  return (
+    <div className="animate-fade-in-up pb-10">
+      <ManageHotelForm onSave={handleSave} isLoading={isLoading} />
+    </div>
+  );
 };
 
 export default AddHotel;

@@ -12,16 +12,22 @@ const TypeSection = () => {
   const typeWatch = watch("type");
 
   return (
-    <div>
-      <h2 className="text-2xl font-bold mb-3">Type</h2>
-      <div className="grid grid-cols-5 gap-2">
+    <div className="flex flex-col gap-4">
+      <h2 className="text-2xl font-bold text-gray-900 tracking-tight">Property Type</h2>
+      <p className="text-gray-500 text-sm mb-2">Select the category that best describes your property.</p>
+      
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
         {hotelTypes.map((type) => (
           <label
-            className={
-              typeWatch === type
-                ? "cursor-pointer bg-blue-300 text-sm rounded-full px-4 py-2 font-semibold"
-                : "cursor-pointer bg-gray-300 text-sm rounded-full px-4 py-2 font-semibold"
-            }
+            key={type}
+            className={`
+              cursor-pointer rounded-xl px-4 py-3 text-sm font-bold text-center transition-all duration-200 border
+              ${
+                typeWatch === type
+                  ? "bg-blue-50 border-blue-500 text-blue-700 shadow-sm ring-1 ring-blue-500"
+                  : "bg-white border-gray-200 text-gray-600 hover:border-blue-300 hover:bg-gray-50"
+              }
+            `}
           >
             <input
               type="radio"
@@ -36,7 +42,7 @@ const TypeSection = () => {
         ))}
       </div>
       {errors.type && (
-        <span className="text-red-500 text-sm font-bold">
+        <span className="text-red-500 text-sm font-medium mt-1 pl-1">
           {errors.type.message}
         </span>
       )}

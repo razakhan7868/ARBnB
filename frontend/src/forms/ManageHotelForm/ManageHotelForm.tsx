@@ -70,21 +70,41 @@ const ManageHotelForm = ({ onSave, isLoading, hotel }: Props) => {
 
   return (
     <FormProvider {...formMethods}>
-      <form className="flex flex-col gap-10" onSubmit={onSubmit}>
-        <DetailsSection />
-        <TypeSection />
-        <FacilitiesSection />
-        <GuestsSection />
-        <ImagesSection />
-        <span className="flex justify-end">
+      <form className="flex flex-col gap-8 bg-white rounded-2xl shadow-xl border border-gray-100 p-8 md:p-10" onSubmit={onSubmit}>
+        <div className="pb-4 border-b border-gray-100">
+           <h1 className="text-3xl font-extrabold text-gray-900 tracking-tight">
+             {hotel ? "Edit Hotel Details" : "Add New Hotel"}
+           </h1>
+           <p className="text-gray-500 mt-2 font-medium">
+             {hotel ? "Update the information for your property listing." : "Fill out the details below to list your property."}
+           </p>
+        </div>
+        
+        <div className="flex flex-col gap-10">
+          <DetailsSection />
+          
+          <div className="h-px bg-gray-100 w-full rounded-full"></div>
+          <TypeSection />
+          
+          <div className="h-px bg-gray-100 w-full rounded-full"></div>
+          <FacilitiesSection />
+          
+          <div className="h-px bg-gray-100 w-full rounded-full"></div>
+          <GuestsSection />
+          
+          <div className="h-px bg-gray-100 w-full rounded-full"></div>
+          <ImagesSection />
+        </div>
+        
+        <div className="flex justify-end pt-6 border-t border-gray-100 mt-4">
           <button
             disabled={isLoading}
             type="submit"
-            className="bg-blue-600 text-white p-2 font-bold hover:bg-blue-500 text-xl disabled:bg-gray-500"
+            className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-xl font-bold transition-all shadow-md shadow-blue-500/20 active:scale-95 text-lg disabled:opacity-70 disabled:cursor-not-allowed flex items-center gap-2"
           >
-            {isLoading ? "Saving..." : "Save"}
+            {isLoading ? "Saving Changes..." : "Save Hotel Details"}
           </button>
-        </span>
+        </div>
       </form>
     </FormProvider>
   );

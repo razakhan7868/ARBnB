@@ -6,22 +6,22 @@ const Header = () => {
   const { isLoggedIn } = useAppContext();
 
   return (
-    <div className="bg-blue-800 py-6">
-      <div className="container mx-auto flex justify-between">
-        <span className="text-3xl text-white font-bold tracking-tight">
+    <header className="fixed w-full top-0 z-50 bg-blue-900/95 backdrop-blur-md border-b border-blue-800/50 shadow-sm transition-all duration-300">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <span className="text-2xl md:text-3xl text-white font-extrabold tracking-tight drop-shadow-sm">
           <Link to="/">VisionInn</Link>
         </span>
-        <span className="flex space-x-2">
+        <nav className="flex items-center space-x-1 md:space-x-4">
           {isLoggedIn ? (
             <>
               <Link
-                className="flex items-center text-white px-3 font-bold hover:bg-blue-600"
+                className="text-blue-100 px-3 py-2 rounded-lg font-medium hover:text-white hover:bg-blue-800 transition-all duration-200"
                 to="/my-bookings"
               >
                 My Bookings
               </Link>
               <Link
-                className="flex items-center text-white px-3 font-bold hover:bg-blue-600"
+                className="text-blue-100 px-3 py-2 rounded-lg font-medium hover:text-white hover:bg-blue-800 transition-all duration-200"
                 to="/my-hotels"
               >
                 My Hotels
@@ -31,14 +31,14 @@ const Header = () => {
           ) : (
             <Link
               to="/sign-in"
-              className="flex bg-white items-center text-blue-600 px-3 font-bold hover:bg-gray-100"
+              className="bg-white text-blue-600 px-5 py-2.5 rounded-xl font-bold hover:bg-blue-50 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:scale-95"
             >
               Sign In
             </Link>
           )}
-        </span>
+        </nav>
       </div>
-    </div>
+    </header>
   );
 };
 

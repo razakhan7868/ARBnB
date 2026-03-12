@@ -9,13 +9,18 @@ interface Props {
 
 export const MainLayout = ({ children }: Props) => {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen bg-slate-50">
       <Header />
-      <Hero />
-      <div className="container mx-auto">
+
+      <div className="pt-20">
+        <Hero />
         <SearchBar />
       </div>
-      <div className="container mx-auto py-10 flex-1">{children}</div>
+
+      <div className="max-w-7xl mx-auto px-4 pt-10 pb-4 sm:px-6 lg:px-8 flex-1 w-full">
+        {children}
+      </div>
+
       <Footer />
     </div>
   );

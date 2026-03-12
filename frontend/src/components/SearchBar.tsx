@@ -32,12 +32,12 @@ const SearchBar = () => {
   maxDate.setFullYear(maxDate.getFullYear() + 1);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 -mt-8 lg:-mt-10 mb-8">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 -mt-12 lg:-mt-14 mb-14">
       <form
         onSubmit={handleSubmit}
-        className="bg-white rounded-2xl shadow-xl border border-gray-100 p-2 lg:p-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-2 lg:gap-3 items-center focus-within:ring-2 focus-within:ring-blue-100 transition-all duration-300"
+        className="bg-white rounded-2xl shadow-xl border border-gray-100 p-3 lg:p-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3 lg:gap-4 items-center focus-within:ring-2 focus-within:ring-blue-100 transition-all duration-300"
       >
-        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 items-center gap-2 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
+        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-4 items-center gap-3 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
           <MapPin size={22} className="text-blue-500 shrink-0" />
           <input
             placeholder="Where are you going?"
@@ -47,7 +47,7 @@ const SearchBar = () => {
           />
         </div>
 
-        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 items-center gap-4 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
+        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-4 items-center gap-4 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
           <Users size={22} className="text-blue-500 shrink-0" />
           <div className="flex flex-1 justify-between gap-4">
             <label className="flex items-center gap-1.5 text-sm font-medium text-gray-600 whitespace-nowrap">
@@ -79,7 +79,7 @@ const SearchBar = () => {
           </div>
         </div>
 
-        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 items-center gap-2 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
+        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-4 items-center gap-3 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
           <CalendarDays size={22} className="text-blue-500 shrink-0" />
           <DatePicker
             selected={checkIn}
@@ -95,7 +95,7 @@ const SearchBar = () => {
           />
         </div>
 
-        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 items-center gap-2 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
+        <div className="flex bg-gray-50 border border-gray-200 rounded-xl px-4 py-4 items-center gap-3 focus-within:border-blue-400 focus-within:ring-1 focus-within:ring-blue-400 transition-colors w-full">
           <CalendarDays size={22} className="text-blue-500 shrink-0" />
           <DatePicker
             selected={checkOut}
@@ -112,7 +112,7 @@ const SearchBar = () => {
         </div>
 
         <div className="flex gap-2 w-full h-full lg:h-auto">
-          <button className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white py-3 px-4 rounded-xl font-bold transition-all shadow-md shadow-blue-500/20 active:scale-[0.98]">
+          <button className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold transition-all shadow-md shadow-blue-500/20 active:scale-[0.98]">
             <Search size={20} />
             Search
           </button>
@@ -125,7 +125,7 @@ const SearchBar = () => {
               setAdultCount(1);
               setChildCount(0);
             }}
-            className="flex-none flex items-center justify-center bg-red-50 hover:bg-red-100 text-red-600 border border-red-200 py-3 px-4 rounded-xl font-bold transition-all active:scale-[0.98]"
+            className="flex-none flex items-center justify-center bg-red-50 hover:bg-red-100 text-red-600 border border-red-200 py-4 px-5 rounded-xl font-bold transition-all active:scale-[0.98]"
           >
             Clear
           </button>
