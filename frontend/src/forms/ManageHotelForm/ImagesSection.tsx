@@ -56,7 +56,7 @@ const ImagesSection = () => {
                 return "At least one image should be added";
               }
 
-              if (totalLength > 6) {
+              if (totalLength > 20) {
                 return "Total number of images cannot be more than 6";
               }
 

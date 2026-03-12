@@ -4,7 +4,8 @@ import {
   Routes,
   Navigate,
 } from "react-router-dom";
-import Layout from "./layouts/Layout";
+import { MainLayout } from "./layouts/MainLayout";
+import { SimpleLayout } from "./layouts/SimpleLayout";
 import Register from "./pages/Register";
 import SignIn from "./pages/SignIn";
 import AddHotel from "./pages/AddHotel";
@@ -25,41 +26,41 @@ const App = () => {
         <Route
           path="/"
           element={
-            <Layout>
+            <MainLayout>
               <Home />
-            </Layout>
+            </MainLayout>
           }
         />
         <Route
           path="/search"
           element={
-            <Layout>
+            <MainLayout>
               <Search />
-            </Layout>
+            </MainLayout>
           }
         />
         <Route
           path="/detail/:hotelId"
           element={
-            <Layout>
+            <MainLayout>
               <Detail />
-            </Layout>
+            </MainLayout>
           }
         />
         <Route
           path="/register"
           element={
-            <Layout>
+            <SimpleLayout>
               <Register />
-            </Layout>
+            </SimpleLayout>
           }
         />
         <Route
           path="/sign-in"
           element={
-            <Layout>
+            <SimpleLayout>
               <SignIn />
-            </Layout>
+            </SimpleLayout>
           }
         />
 
@@ -68,42 +69,42 @@ const App = () => {
             <Route
               path="/hotel/:hotelId/booking"
               element={
-                <Layout>
+                <SimpleLayout>
                   <Booking />
-                </Layout>
+                </SimpleLayout>
               }
             />
 
             <Route
               path="/add-hotel"
               element={
-                <Layout>
+                <SimpleLayout>
                   <AddHotel />
-                </Layout>
+                </SimpleLayout>
               }
             />
             <Route
               path="/edit-hotel/:hotelId"
               element={
-                <Layout>
+                <SimpleLayout>
                   <EditHotel />
-                </Layout>
+                </SimpleLayout>
               }
             />
             <Route
               path="/my-hotels"
               element={
-                <Layout>
+                <SimpleLayout>
                   <MyHotels />
-                </Layout>
+                </SimpleLayout>
               }
             />
             <Route
               path="/my-bookings"
               element={
-                <Layout>
+                <SimpleLayout>
                   <MyBookings />
-                </Layout>
+                </SimpleLayout>
               }
             />
           </>
